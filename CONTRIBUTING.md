@@ -19,15 +19,15 @@ python -m pip install pytest mkdocs-material
 
 1. Tao nhanh feature tu `main`.
 2. Viet ma va bo sung test cho hanh vi moi.
-3. Cap nhat tai lieu va `CHANGELOG.md` neu API hoac hanh vi thay doi.
-4. Chay kiem tra:
+1. Cap nhat tai lieu va `CHANGELOG.md` neu API hoac hanh vi thay doi.
+1. Chay kiem tra:
 
 ```bash
 pytest
 mkdocs build --strict
 ```
 
-5. Mo Pull Request va mo ta thay doi, ly do va cach kiem thu.
+1. Mo Pull Request va mo ta thay doi, ly do va cach kiem thu.
 
 ## Quy uoc commit
 
