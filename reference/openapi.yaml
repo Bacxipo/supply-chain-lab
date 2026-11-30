@@ -1,0 +1,49 @@
+openapi: 3.0.3
+info:
+  title: PyDataClean API
+  version: 1.2.0
+  description: API mo ta thao tac lam sach DataFrame.
+servers:
+  - url: https://api.pydataclean.example
+paths:
+  /clean:
+    post:
+      summary: Lam sach du lieu dau vao
+      operationId: cleanData
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/CleanRequest"
+      responses:
+        "200":
+          description: Du lieu da duoc lam sach
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/CleanResponse"
+        "400":
+          description: Dữ liệu đầu vào không hợp lệ
+        "422":
+          description: Không thể áp dụng quy tắc lam sach
+components:
+  schemas:
+    CleanRequest:
+      type: object
+      required:
+        - data
+      properties:
+        data:
+          type: array
+          items:
+            type: object
+    CleanResponse:
+      type: object
+      required:
+        - data
+      properties:
+        data:
+          type: array
+          items:
+            type: object
